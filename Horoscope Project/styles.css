@@ -1,0 +1,130 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+body{
+    margin: 0;
+    background-color: #180E28;
+}
+
+.front-body{
+    margin-top: 10rem;
+    margin-left: 7rem;
+    margin-right: 7rem;
+    position: relative;
+    background-color: beige;
+    justify-content: center;
+    align-items: center;
+    display: block;
+    border-radius: 20px;
+    text-align: center;
+}
+h1{
+    padding: 10px;
+    font-family: consolas, sans-serif, impact;
+    color: #180E28;
+}
+
+input{
+    margin-left: 5px;
+    border: 1px solid #B58AF5;
+    border-radius: 5px;
+    background-color: #B58AF5;
+}
+input:placeholder-shown{
+    font-family: consolas, sans-serif;
+}
+input:hover{
+    background-color: beige;
+}
+
+#name, #month{
+    font-family: consolas, sans-serif;
+    display: flex;
+    justify-content: left;
+    align-items: left;
+    text-align: left;
+    margin-left: 30px;
+}
+button{
+    padding: 3px;
+    border-radius: 7px;
+    margin-bottom: 10px;
+    background-color: beige;
+    border-color: white;
+    font-family: consolas, sans-serif;
+    
+}
+button:hover{
+    transform: scale(1.2);
+    background-color: #B58AF5;
+    color: white;
+    
+}
+
+.openBtn{
+    padding: 10px 20px;
+    margin: 3px;
+    border: none;
+    background: #dbd492;
+    cursor: pointer;
+    transition: 0.3s;
+}
+/*Overlay*/
+.popup-overlay{
+    display: none;/*So it's hidden at first*/
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6);
+    justify-content: center;
+    align-items: center;
+    /*display: flex; was removed since in JS I already put for it to open as a flex object*/
+}
+
+/*The actual popup*/
+.popup{
+    background: beige;
+    padding: 25px;
+    border-radius: 12px;
+    width: 350px;
+    text-align: center;
+    box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.6);
+    animation: zoomIn 0.4s ease forwards;
+    font-family: consolas, sans-serif;
+}
+img{
+    padding: auto;
+    margin: auto;
+    width: 100px;
+}
+/*Closing Button*/
+.close-btn {
+  margin-top: 15px;
+  padding: 8px 15px;
+  background: #e74c3c;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.close-btn:hover {
+  background: #c0392b;
+}
+
+/*Animations*/
+@keyframes zoomIn {
+  from {
+    transform: scale(0.7);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
